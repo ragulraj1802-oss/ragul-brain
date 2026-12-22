@@ -1,4 +1,4 @@
-// New Brain v1 — zero-dependency Node. npm start. No API key.
+// Jennifer v2 — zero-dependency Node. npm start. No API key.
 const http=require('http'),crypto=require('crypto');
 const store=require('./lib/store'),brain=require('./lib/brain'),{page}=require('./lib/page');
 let data=store.load();
@@ -12,7 +12,7 @@ function login(res){const t=crypto.randomBytes(24).toString('hex');sessions.add(
 const server=http.createServer(async(req,res)=>{
   const url=new URL(req.url,'http://x');
   try{
-    if(url.pathname==='/healthz')return json(res,{ok:true,brain:data.brain,learned:data.learned.length,apiKey:false});
+    if(url.pathname==='/healthz')return json(res,{ok:true,name:'Jennifer',brain:data.brain,learned:data.learned.length,apiKey:false});
     if(url.pathname==='/'&&req.method==='GET')return send(res,200,'text/html',page({passwordHash:data.passwordHash,authed:authed(req),brain:data.brain}));
     if(url.pathname==='/setup'&&req.method==='POST'){
       if(data.passwordHash)return send(res,400,'text/plain','already setup');
@@ -37,7 +37,7 @@ const server=http.createServer(async(req,res)=>{
       if(data.chat.length>200)data.chat=data.chat.slice(-200);
       store.save(data);return json(res,{reply:out.reply,brain:data.brain});
     }
-    if(url.pathname==='/api/retrain'&&req.method==='POST'){brain.retrain(data);store.save(data);return json(res,{ok:true,brain:data.brain});}
+    if(url.pathname==='/api/retrain'&&req.method==='POST'){brain.retrain(data);store.save(data);return json(res,{ok:true,name:'Jennifer',brain:data.brain});}
     if(url.pathname==='/api/proposal'&&req.method==='POST'){
       const {id,approve}=JSON.parse(await body(req)||'{}');
       const p=data.proposals.find(x=>x.id===id);
@@ -50,4 +50,4 @@ const server=http.createServer(async(req,res)=>{
   }catch(e){return send(res,500,'application/json',JSON.stringify({error:String(e.message||e)}));}
 });
 const PORT=process.env.PORT||3000;
-server.listen(PORT,()=>console.log('New Brain running on port '+PORT+' — version '+data.brain.version+', learned '+data.learned.length+', no API key'));
+server.listen(PORT,()=>console.log('Jennifer running on port '+PORT+' — version '+data.brain.version+', learned '+data.learned.length+', no API key'));

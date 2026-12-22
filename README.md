@@ -1,6 +1,6 @@
-# 🧠 New Brain — Un Sondha AI Brain v1
+# 🧠 Jennifer v2 — Ragul-oda Sondha AI
 
-Idhu un sondha brain Ragul. **API key illa, veliya AI illa, ellame un control.**
+Naan Jennifer, un sondha AI Ragul. **API key illa, veliya AI illa, ellame un control.**
 Nee solli kudukka kudukka adhuvae kathukittu upgrade aagum.
 
 ## Run panna (laptop)
@@ -15,7 +15,11 @@ Note: free hosting-la data.json restart-la azhiyalam — mukkiyamna database upg
 
 ## Epdi teach panna
 Chat-laye type pannu:
-- `teach: un peru enna => Naan Ragul oda sondha brain da`
+- `teach: un peru enna => En peru Jennifer da`
+- **Bulk teach:** neraya `teach:` lines onna paste pannu, ellathayum thani thaniya kathukkuven
+- **Spelling:** enne/enna, per/peru/name, yar/yaar maadhiri thappa type pannalum purinjikkuven
+- **Technical:** civil (concrete, BoQ, AutoCAD, safety), computer/phone, AI/programming basics theriyum
+- **Thinking:** kanakku (`25 * 4 enna`, `3000 la 10% evlo`), compare (`concrete vs steel edhu nalladhu`), plan steps
 - `correct: kelvi => sariyaana badhil` (thappu fix panna)
 - `remember: en birthday ...` / `memories`
 - `task: velai naalaikku` / `tasks` / `done 1`
@@ -25,7 +29,7 @@ Chat-laye type pannu:
 - `help` — ella commands
 
 Theriyaadha kelvi ketta, naan adha collect panni unna teach panna keppen.
-Teach panna udane brain auto-retrain aagi version perusagum (1.0.0 → 1.0.1 → ...).
+Teach panna udane brain auto-retrain aagi version perusagum (2.0.0 → 2.0.1 → ...).
 
 ## Self-upgrade epdi work aagum
 1. Nee pesuradhu / teach pandradhu ellaam learning data-la save aagum
@@ -38,6 +42,6 @@ Web ready aanadhum, indha web URL-a WebView APK-aa maathalam (Galaxy Hire / Sakt
 Web-la change panna APK-layum maaridum.
 
 ## Honest limit
-V1 chinna kozhandhai maadhiri dhaan — Gemini maadhiri ella kelvikkum badhil theriyaadhu.
+Jennifer innum chinna kozhandhai maadhiri dhaan — Gemini maadhiri ella kelvikkum badhil theriyaadhu.
 Aana nee teach panna panna, un style, un vishayam ellaam kathukittu valarum.
 Idhu un brain, un data, un control. Yaarukum API key-um illa, bill-um illa.
