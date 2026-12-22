@@ -1,4 +1,4 @@
-# 🧠 Jennifer v3 — Ragul-oda Sondha AI
+# 🧠 Jennifer v4 — Ragul-oda Sondha AI
 
 Naan Jennifer, un sondha AI Ragul. **API key illa, veliya AI illa, ellame un control.**
 Nee solli kudukka kudukka adhuvae kathukittu upgrade aagum.
@@ -36,7 +36,7 @@ Chat-laye type pannu:
 - `help` — ella commands
 
 Theriyaadha kelvi ketta, naan adha collect panni unna teach panna keppen.
-Teach panna udane brain auto-retrain aagi version perusagum (3.0.0 → 3.0.1 → ...).
+Teach panna udane brain auto-retrain aagi version perusagum (4.0.0 → 4.0.1 → ...).
 
 ## Self-training (naane train pannikuren)
 - Ovvoru chat-layum kathukkuven: fact sonna (`enakku cricket pudikkum`), definition sonna (`X na Y`), correction sonna (`sariyaana badhil: ...`) — naane teach line create panni save pannikuren
@@ -60,3 +60,11 @@ Web-la change panna APK-layum maaridum.
 Jennifer innum chinna kozhandhai maadhiri dhaan — Gemini maadhiri ella kelvikkum badhil theriyaadhu.
 Aana nee teach panna panna, un style, un vishayam ellaam kathukittu valarum.
 Idhu un brain, un data, un control. Yaarukum API key-um illa, bill-um illa.
+
+## Conversation + Self-study (v4 pudhusu)
+- **Conversation:** summa pesalam — multi-turn context, follow-up (`adhu enna`, `yen`, `innum sollu`), emotion puriyum (kaduppu/sandhosham/bore/tired), small talk, avale kelvi thirumba keppa
+- **Naane poi padikuren:** theriyaadha topic ketta, naane web-la thedi padichu (Wikipedia / DuckDuckGo, API key illa), simple-aa solli, brain-la save pannikuren. Source-um solluven
+- `padichu sollu concrete` / `thedi sollu python` / `concrete pathi padichu sollu` — nee sonna topic-a naane padichu varen
+- `enna padicha` — naane padicha topic list
+- **Periodic self-study:** server awake irukura time-la, civil/python/AI topic onnu onna naane padichu kathukkuven (rate-limited, log irukku). Daily self-train-um pannikuren
+- Net illa-na graceful-aa solliduven, teach panna keppen

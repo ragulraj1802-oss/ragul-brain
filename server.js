@@ -1,4 +1,4 @@
-// Jennifer v3 — zero-dependency Node. npm start. No API key.
+// Jennifer v4 — zero-dependency Node. npm start. No API key.
 const http=require('http'),crypto=require('crypto');
 const store=require('./lib/store'),brain=require('./lib/brain'),{page}=require('./lib/page');
 let data=store.load();
@@ -59,7 +59,7 @@ const server=http.createServer(async(req,res)=>{
     if(url.pathname==='/api/state')return json(res,{brain:data.brain,learned:data.learned,unknown:data.unknown,proposals:data.proposals,learningLog:data.learningLog,memories:data.memories,tasks:data.tasks,settings:data.settings,chat:data.chat,training:data.training||{}});
     if(url.pathname==='/api/chat'&&req.method==='POST'){
       const {message}=JSON.parse(await body(req)||'{}');
-      const out=brain.answer(data,String(message||''));
+      const out=await brain.answer(data,String(message||''));
       data.chat.push({role:'user',text:String(message||''),at:new Date().toISOString()});
       data.chat.push({role:'bot',text:out.reply,at:new Date().toISOString()});
       if(data.chat.length>200)data.chat=data.chat.slice(-200);
@@ -77,7 +77,8 @@ const server=http.createServer(async(req,res)=>{
     return send(res,404,'text/plain','not found');
   }catch(e){return send(res,500,'application/json',JSON.stringify({error:String(e.message||e)}));}
 });
-// Periodic self-training: Jennifer retrains herself every hour (safe knowledge only).
-setInterval(()=>{try{brain.selfTrain(data,'1 hour timer');store.save(data);}catch(e){}},3600e3).unref();
+// Periodic self-training + self-study: retrains hourly and studies one interest topic
+// (civil/python/AI, rate-limited inside brain, only while server is awake).
+setInterval(async()=>{try{brain.selfTrain(data,'1 hour timer');await brain.selfStudyOnce(data);store.save(data);}catch(e){}},3600e3).unref();
 const PORT=process.env.PORT||3000;
 server.listen(PORT,()=>console.log('Jennifer running on port '+PORT+' — version '+data.brain.version+', learned '+data.learned.length+', no API key'));
