@@ -1,4 +1,4 @@
-# 🧠 Jennifer v6 — Ragul-oda Sondha AI
+# 🧠 Jennifer v7 EXTREME — Ragul-oda Sondha AI
 
 Naan Jennifer, un sondha AI Ragul. **API key illa, veliya AI illa, ellame un control.**
 Nee solli kudukka kudukka adhuvae kathukittu upgrade aagum.
@@ -37,7 +37,7 @@ Chat-laye type pannu:
 - `help` — ella commands
 
 **v6 conversation:** Good morning/evening/night, daily chat, enna theriyum, joke, kadhai, opinion, emotion, follow-up — ellaam natural-aa pesuven. Theriyaadha topic-na first naane web-la thedi padichu kathukkuven; teach panna kekuradhu last resort mattum dhaan.
-Teach panna udane brain auto-retrain aagi version perusagum (6.0.0 → 6.0.1 → ...).
+Teach panna udane brain auto-retrain aagi version perusagum (7.0.0 → 7.0.1 → ...).
 
 ## Self-training (naane train pannikuren)
 - Ovvoru chat-layum kathukkuven: fact sonna (`enakku cricket pudikkum`), definition sonna (`X na Y`), correction sonna (`sariyaana badhil: ...`) — naane teach line create panni save pannikuren
@@ -69,3 +69,15 @@ Idhu un brain, un data, un control. Yaarukum API key-um illa, bill-um illa.
 - `enna padicha` — naane padicha topic list
 - **Periodic self-study:** server awake irukura time-la, civil/python/AI topic onnu onna naane padichu kathukkuven (rate-limited, log irukku). Daily self-train-um pannikuren
 - Net illa-na graceful-aa solliduven, teach panna keppen
+
+
+## v7 EXTREME own-brain (no API)
+- Intent classifier (Naive Bayes) boot-la thousands of Tanglish pattern variants-la train aagum: greeting, tired, stress, happy, sad, anger, motivation, dream, money, family, friends, love, food, cooking, health, sleep, work, career, study, travel, home, weather, joke, story, opinion, advice, bored, plans...
+- Entity/memory: place, food, likes/dislikes, favourite, name, when — chat-la irundhu eduthu nyabagam vechukkum.
+- Retrieval KB perusu: life, civil, Python, science, history, geography, UAE/India, money, health, cooking, travel, English vocab (80+ words meaning).
+- Sentence generation: n-gram/Markov built-in corpus + learned/studied text-la train aagi, template-oda serndhu coherent-aa pesum.
+- Self-study aggressive: Wikipedia + Simple Wikipedia + DuckDuckGo parallel thedi, merge panni, Tanglish framing-oda sollum, 30 days cache. Theriyaadha kelvi study queue-la poi, server awake irukumbodhu naane padichukkuven.
+- Self-training: facts/corrections/preferences learn, auto teach lines, retrain, weak answer prune, proposals (code change-na Ragul approval dhaan).
+- Permanent password (`OWNER_PASSWORD_HASH`), bulk teach, fuzzy spelling ellaam same.
+
+**Honest limit:** Idhu sondha brain maximum dhaan — patterns + KB + web study + Markov + learned memory. ChatGPT/Gemini-level general reasoning varaadhu. Learned data Render free-la ephemeral; permanent password mattum env-la safe.
