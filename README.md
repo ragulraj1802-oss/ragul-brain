@@ -1,4 +1,4 @@
-# 🧠 Jennifer v4 — Ragul-oda Sondha AI
+# 🧠 Jennifer v5 — Ragul-oda Sondha AI
 
 Naan Jennifer, un sondha AI Ragul. **API key illa, veliya AI illa, ellame un control.**
 Nee solli kudukka kudukka adhuvae kathukittu upgrade aagum.
@@ -26,6 +26,7 @@ Chat-laye type pannu:
 - **Spelling:** enne/enna, per/peru/name, yar/yaar maadhiri thappa type pannalum purinjikkuven
 - **Technical:** civil (concrete, BoQ, AutoCAD, safety), computer/phone, AI/programming basics theriyum
 - **Python:** variable, print, loop, function, list, dict, if/else, class, import, error types — example-oda solluven
+- **Life knowledge (29 vayasu mature level):** panam/save/budget, velai/career, health general, saapadu/cooking, veedu, travel, family/relationship, kovam/mudivu/confidence, safety/scam, English vaarthai artham, general knowledge — amaithiya sister/friend maadhiri advice, follow-up kelvi keppen
 - **Thinking:** kanakku (`25 * 4 enna`, `3000 la 10% evlo`), compare (`concrete vs steel edhu nalladhu`), plan steps
 - `correct: kelvi => sariyaana badhil` (thappu fix panna)
 - `remember: en birthday ...` / `memories`
@@ -36,7 +37,7 @@ Chat-laye type pannu:
 - `help` — ella commands
 
 Theriyaadha kelvi ketta, naan adha collect panni unna teach panna keppen.
-Teach panna udane brain auto-retrain aagi version perusagum (4.0.0 → 4.0.1 → ...).
+Teach panna udane brain auto-retrain aagi version perusagum (5.0.0 → 5.0.1 → ...).
 
 ## Self-training (naane train pannikuren)
 - Ovvoru chat-layum kathukkuven: fact sonna (`enakku cricket pudikkum`), definition sonna (`X na Y`), correction sonna (`sariyaana badhil: ...`) — naane teach line create panni save pannikuren

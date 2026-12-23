@@ -1,4 +1,4 @@
-// Jennifer v4 — zero-dependency Node. npm start. No API key.
+// Jennifer v5 — zero-dependency Node. npm start. No API key.
 const http=require('http'),crypto=require('crypto');
 const store=require('./lib/store'),brain=require('./lib/brain'),{page}=require('./lib/page');
 let data=store.load();
