@@ -1,4 +1,4 @@
-# 🧠 Jennifer v5 — Ragul-oda Sondha AI
+# 🧠 Jennifer v6 — Ragul-oda Sondha AI
 
 Naan Jennifer, un sondha AI Ragul. **API key illa, veliya AI illa, ellame un control.**
 Nee solli kudukka kudukka adhuvae kathukittu upgrade aagum.
@@ -36,8 +36,8 @@ Chat-laye type pannu:
 - `upgrade` — en self-upgrade proposals
 - `help` — ella commands
 
-Theriyaadha kelvi ketta, naan adha collect panni unna teach panna keppen.
-Teach panna udane brain auto-retrain aagi version perusagum (5.0.0 → 5.0.1 → ...).
+**v6 conversation:** Good morning/evening/night, daily chat, enna theriyum, joke, kadhai, opinion, emotion, follow-up — ellaam natural-aa pesuven. Theriyaadha topic-na first naane web-la thedi padichu kathukkuven; teach panna kekuradhu last resort mattum dhaan.
+Teach panna udane brain auto-retrain aagi version perusagum (6.0.0 → 6.0.1 → ...).
 
 ## Self-training (naane train pannikuren)
 - Ovvoru chat-layum kathukkuven: fact sonna (`enakku cricket pudikkum`), definition sonna (`X na Y`), correction sonna (`sariyaana badhil: ...`) — naane teach line create panni save pannikuren
